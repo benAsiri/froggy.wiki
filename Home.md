@@ -1,0 +1,2 @@
+Within less than half a Kilo meter of Froggy Weligama, you can also find Ocean Bay Surf Resort, Freedom Surf School, Desu Clothing, Automa Tyre Mart, Beach Break Surf Camp, Surfers Paradise Sri Lanka, ALOHA Weligama, Seals Harbor Hotel, Chill Bay Weligama, Aura Beach Club By W15, NOMAD Cafe Boutique, Wimal Saw Mill, When in Weligama, The Spoon, Wimal Wood Stock Surf House, Lucky's Surf School, Weligama Bay Surf Shop, Good Story Coffee Shop Weligama, Personal surf instructor, Surf Mania and many more.
+
